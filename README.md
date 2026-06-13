@@ -1,2 +1,2 @@
-# Machine-Learning-
-everyday progress
+# Machine-Learning 
+everyday progress, all algorithms and preprocessing techniques
